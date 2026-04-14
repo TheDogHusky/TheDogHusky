@@ -2,7 +2,7 @@
 
 # <center>Hey there! I'm Adam.</center>
 
-I'm a French essentially web developer, but also a songwriter/singer. 
+I'm an essentially French web developer, but also a songwriter/singer. 
 
 I make things that sometimes work.
 
