@@ -6,23 +6,25 @@ I'm essentially a French web developer, but also a songwriter/singer.
 
 I make things that sometimes work.
 
-I'm currently working on a few projects, including new songs and [NekoViewer](https://git.classydev.fr/Adam/nekoviewer).
+I'm currently working on a few projects, including new songs and [Sun](https://github.com/SunFR-Dev).
 
 I'm always looking to collaborate on new or existing projects, so feel free to contact me!
 
-Currently, a student at [Simone-Veil](https://lycee-simone-veil-liffre.ac-rennes.fr/) high school.
+Currently, a student at [ESRA Bretagne](https://esra.edu/).
 
 ## 📫 How to reach me
 
 - Email: [contact@classydev.fr](mailto:contact@classydev.fr)
 - Contact form: [classydev.fr](https://classydev.fr/#contact)
 
+> Please note that due to the fat that I'm a student, I am not available for jobs.
+
 ## ⚡ Skills
 
 - **Languages**: `HTML`, `CSS`, `JavaScript`, `TypeScript`, `Python`, `Java`.
 - **Frameworks**: `Nuxt`, `Vue`, `Express`.
 - **Tools**: `Git`, `Docker`.
-- **Other**: `Songwriting`, `Singing`, `Guitar`, `Piano`, `Producing`.
+- **Other**: `Songwriting`, `Singing`, `Guitar`, `Piano`, `Producing`, `Sound Engineering`.
 
 ## 📋 Current projects
 
